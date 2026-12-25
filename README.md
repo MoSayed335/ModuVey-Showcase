@@ -5,10 +5,10 @@ CodeGuard AI uses 21 static software metrics to flag modules that may contain de
 Developers and QA teams can use those flags to plan reviews and tests.</p>
 
 <p align="center">
-<img src="assets/branding/category.svg" alt="Quality engineering and defect prediction">
-<img src="assets/branding/runtime.svg" alt="Local scoring in Python">
-<img src="assets/branding/stack.svg" alt="Scikit-learn">
-<img src="assets/branding/charts.svg" alt="Streamlit and Plotly">
+<img width="279" src="assets/branding/category.svg" alt="Quality engineering and defect prediction">
+<img width="163" src="assets/branding/runtime.svg" alt="Local scoring in Python">
+<img width="129" src="assets/branding/stack.svg" alt="Scikit-learn">
+<img width="136" src="assets/branding/charts.svg" alt="Streamlit and Plotly">
 </p>
 
 <p align="center"><a href="#overview">Overview</a> · <a href="#live-preview">Live preview</a> · <a href="#features">Features</a> · <a href="#architecture">Architecture</a> · <a href="#performance">Performance</a> · <a href="#editions">Editions</a> · <a href="#faq">FAQ</a> · <a href="#author">Author</a></p>
@@ -27,7 +27,7 @@ Supply measurements from your existing metrics tool. CodeGuard AI checks the inp
 ## Live preview
 
 <p align="center"><a href="assets/demo/demo.mp4"><img src="assets/demo/demo.gif" width="94%" alt="Dashboard walkthrough from module measurements to a two-row batch and model evaluation"></a><br>
-<a href="assets/demo/demo.mp4"><strong>Watch the full HD recording (MP4)</strong></a></p>
+<a href="assets/demo/demo.mp4"><strong>Watch the full HD recording (MP4)</strong></a> · <a href="https://raw.githubusercontent.com/MoSayed335/CodeGuard-AI-Showcase/main/assets/demo/demo.mp4">Direct download</a></p>
 
 The recording shows the full project dashboard with historical KC1 charts and two illustrative inputs. Pro has a focused review dashboard. Basic runs from the command line. [Compare the screens and exports](docs/EDITIONS.md).
 
