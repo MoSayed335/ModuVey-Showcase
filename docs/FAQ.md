@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-**What is CodeGuard AI?** A tool that uses software measurements to flag modules for review.
+**What is ModuVey?** A tool that uses software measurements to flag modules for review.
 
 **Who is it for?** Developers, testers and researchers who already have consistent module-level metrics.
 

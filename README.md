@@ -1,7 +1,7 @@
-<p align="center"><img width="100%" src="assets/branding/banner.svg" alt="CodeGuard AI — Predict defects. Prioritize testing. Improve software quality."></p>
+<p align="center"><img width="100%" src="assets/branding/banner.svg" alt="ModuVey — Predict defects. Prioritize testing. Improve software quality."></p>
 
 <p align="center"><strong>Which modules should your team review first?</strong><br>
-CodeGuard AI uses 21 static software metrics to flag modules that may contain defects.<br>
+ModuVey uses 21 static software metrics to flag modules that may contain defects.<br>
 Developers and QA teams can use those flags to plan reviews and tests.</p>
 
 <p align="center">
@@ -22,14 +22,14 @@ A release may touch more modules than a team can review in depth. Large files an
 
 ### The solution
 
-Supply measurements from your existing metrics tool. CodeGuard AI checks the inputs, processes them locally and returns a review flag and a signed score. Use the flag alongside change history, coverage gaps and the consequences of a failure. A reviewer still needs to inspect the code.
+Supply measurements from your existing metrics tool. ModuVey checks the inputs, processes them locally and returns a review flag and a signed score. Use the flag alongside change history, coverage gaps and the consequences of a failure. A reviewer still needs to inspect the code.
 
 ## Live preview
 
 <p align="center"><a href="assets/demo/demo.mp4"><img src="assets/demo/demo.gif" width="94%" alt="Dashboard walkthrough from module measurements to a two-row batch and model evaluation"></a><br>
-<a href="assets/demo/demo.mp4"><strong>Watch the full HD recording (MP4)</strong></a> · <a href="https://raw.githubusercontent.com/MoSayed335/CodeGuard-AI-Showcase/main/assets/demo/demo.mp4">Direct download</a></p>
+<a href="assets/demo/demo.mp4"><strong>Watch the full HD recording (MP4)</strong></a> · <a href="https://raw.githubusercontent.com/MoSayed335/ModuVey-Showcase/main/assets/demo/demo.mp4">Direct download</a></p>
 
-The recording shows the full project dashboard with historical KC1 charts and two illustrative inputs. Pro has a focused review dashboard. Basic runs from the command line. [Compare the screens and exports](docs/EDITIONS.md).
+The recording shows the full project dashboard with ModuVey branding, historical KC1 charts and two illustrative inputs. Pro has a focused review dashboard. Basic runs from the command line. [Compare the screens and exports](docs/EDITIONS.md).
 
 ## Features
 
@@ -154,7 +154,7 @@ These are possible extensions. Neither edition currently includes them.
 
 ## FAQ
 
-**What is CodeGuard AI?** A tool that uses software measurements to flag modules for review.
+**What is ModuVey?** A tool that uses software measurements to flag modules for review.
 
 **Who is it for?** Developers, testers and researchers who already have consistent module-level metrics.
 
@@ -191,4 +191,4 @@ This public showcase contains documentation and media. The commercial implementa
 
 ---
 
-<p align="center"><img src="assets/branding/logo.svg" width="44" alt="CodeGuard AI"><br><strong>CodeGuard AI</strong> · Software quality engineering</p>
+<p align="center"><img src="assets/branding/logo.png" width="72" alt="ModuVey"><br><strong>ModuVey</strong> · Software quality engineering</p>
