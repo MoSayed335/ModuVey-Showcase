@@ -13,6 +13,17 @@ Choose **Basic** when a person or agent checks one module at a time. Choose **Pr
 | Clustering | — | Group assignment and profiles |
 | Exports | Single result JSON | Also batch CSV or JSON and benchmark JSON |
 
+## Watch the skills in use
+
+| Edition | Walkthrough | Agensi |
+|:--|:--|:--|
+| Basic | [One JSON record and input correction](../assets/demo/ModuVey-Basic-Demo.mp4) | [View Basic](https://www.agensi.io/skills/moduvey-basic-ai-software-defect-risk-predictor) |
+| Pro | [Five dashboard pages and CSV review](../assets/demo/ModuVey-Pro-Demo.mp4) | [View Pro](https://www.agensi.io/skills/moduvey-pro-ai-defect-prediction-software-quality-analyt) |
+
+The examples use illustrative measurements. The same 60-line module is flagged in both workflows. Pro adds tools for comparing multiple records and sharing results.
+
+[Browse Mohamed’s Agensi profile](https://www.agensi.io/creators/mohamed-sayed-1)
+
 ## Before you choose
 
 - Basic expects one JSON object up to 65,536 bytes. Its command line can read a file or standard input.

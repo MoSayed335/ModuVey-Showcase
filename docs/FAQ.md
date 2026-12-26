@@ -18,7 +18,7 @@
 
 **Is the source public?** This showcase contains no implementation. The commercial edition packages are distributed separately.
 
-**Where can I get it?** Agensi.io is the planned marketplace. No verified purchase links are available yet.
+**Where can I get it?** Visit [ModuVey Basic](https://www.agensi.io/skills/moduvey-basic-ai-software-defect-risk-predictor) or [ModuVey Pro](https://www.agensi.io/skills/moduvey-pro-ai-defect-prediction-software-quality-analyt) on Agensi. You can also [browse the creator profile](https://www.agensi.io/creators/mohamed-sayed-1).
 
 **Can I apply this to a modern .NET service?** Only as an experiment with compatible metrics. Evaluate on your own labeled modules before relying on the ranking. The KC1 study cannot measure accuracy on a new codebase.
 

@@ -1,8 +1,7 @@
 <p align="center"><img width="100%" src="assets/branding/banner.svg" alt="ModuVey — Predict defects. Prioritize testing. Improve software quality."></p>
 
 <p align="center"><strong>Which modules should your team review first?</strong><br>
-ModuVey uses 21 static software metrics to flag modules that may contain defects.<br>
-Developers and QA teams can use those flags to plan reviews and tests.</p>
+Give your AI agent 21 static metrics per module. ModuVey flags candidates for closer review.<br>Check a single JSON record with Basic or plan a batch of tests with Pro.</p>
 
 <p align="center">
 <img width="279" src="assets/branding/category.svg" alt="Quality engineering and defect prediction">
@@ -11,8 +10,69 @@ Developers and QA teams can use those flags to plan reviews and tests.</p>
 <img width="136" src="assets/branding/charts.svg" alt="Streamlit and Plotly">
 </p>
 
-<p align="center"><a href="#overview">Overview</a> · <a href="#live-preview">Live preview</a> · <a href="#features">Features</a> · <a href="#architecture">Architecture</a> · <a href="#performance">Performance</a> · <a href="#editions">Editions</a> · <a href="#faq">FAQ</a> · <a href="#author">Author</a></p>
-<p align="center"><strong>Coming Soon on Agensi.io</strong> · <a href="docs/EDITIONS.md">Choose an edition</a></p>
+<p align="center"><a href="#moduvey-basic">Basic demo</a> · <a href="#moduvey-pro">Pro demo</a> · <a href="#live-preview">General demo</a> · <a href="#features">Features</a> · <a href="#architecture">Architecture</a> · <a href="#performance">Performance</a> · <a href="#editions">Compare</a> · <a href="#faq">FAQ</a> · <a href="#author">Author</a></p>
+<p align="center"><a href="https://www.agensi.io/skills/moduvey-basic-ai-software-defect-risk-predictor"><img src="assets/branding/agensi-basic.svg" alt="Basic on Agensi"></a> &nbsp; <a href="https://www.agensi.io/skills/moduvey-pro-ai-defect-prediction-software-quality-analyt"><img src="assets/branding/agensi-pro.svg" alt="Pro on Agensi"></a><br><a href="https://www.agensi.io/creators/mohamed-sayed-1">Mohamed Sayed Abdelkader on Agensi</a></p>
+
+## Editions
+
+**Choose Basic** for one review decision at a time. **Choose Pro** if you need a CSV review queue, charts or reports to share with a team. Both skills use the same classifier and give the same label and score for identical measurements.
+
+| Capability | Basic | Pro |
+|:--|:--|:--|
+| Single module · JSON input and output | Yes | Yes |
+| Local CLI and agent skill | Yes | Yes |
+| CSV batch validation and scoring | — | Up to 10,000 rows and 10 MB |
+| Interactive dashboard | — | Five local dashboard pages |
+| Analytics | Signed score and metric summary | Also score distributions and PCA plots |
+| Feature importance and classifier comparison | — | Validation and benchmark views |
+| Clustering | — | Group assignment and profiles |
+| Exports | Single result JSON | Also batch CSV or JSON and benchmark JSON |
+| Setup | Python 3.13 standard library | Python 3.13 plus Streamlit, pandas and Plotly for the dashboard |
+| Marketplace | [Basic on Agensi](https://www.agensi.io/skills/moduvey-basic-ai-software-defect-risk-predictor) | [Pro on Agensi](https://www.agensi.io/skills/moduvey-pro-ai-defect-prediction-software-quality-analyt) |
+
+[Compare file limits and workflows](docs/EDITIONS.md)
+
+### ModuVey Basic
+
+**Check one module before code review.** Give your agent a JSON record from a metrics tool. Basic checks the 21 fields for missing values, invalid counts and inconsistent totals. It returns a predicted label, a signed score and key measurements in JSON. Scoring runs offline with Python alone.
+
+> **Try asking your agent**
+>
+> Check this module’s metrics. If the counts disagree, tell me what to fix. Otherwise, report the review flag and signed score.
+
+In this CLI walkthrough, the first module scores **−0.89938**. For the next module, 100 operators and 80 operands require 180 tokens. Basic rejects 179. After correction, the score is **+1.03085**, so the second module goes to review.
+
+<p align="center">
+<a href="assets/demo/ModuVey-Basic-Demo.mp4"><img src="assets/demo/ModuVey-Basic-Demo.gif" width="96%" alt="Basic CLI walkthrough showing a JSON check, a rejected token count and a corrected prediction"></a><br>
+<a href="assets/demo/ModuVey-Basic-Demo.mp4"><strong>Watch Basic in HD · 0:30</strong></a> &nbsp; · &nbsp; <a href="https://raw.githubusercontent.com/MoSayed335/ModuVey-Showcase/main/assets/demo/ModuVey-Basic-Demo.mp4">Download MP4</a>
+</p>
+<p align="center"><a href="https://www.agensi.io/skills/moduvey-basic-ai-software-defect-risk-predictor"><img src="assets/branding/agensi-basic.svg" alt="Basic on Agensi"></a></p>
+
+### ModuVey Pro
+
+**Build a review queue for a release.** Pro includes the single-module workflow and accepts CSV batches. It checks the whole file before scoring and keeps results in input order so you can match each flag to its original row.
+
+> **Try asking your agent**
+>
+> Review my metrics CSV. List the flagged row numbers, summarize the workload and save the results as CSV and JSON.
+
+The demo uses two illustrative records. **One of two rows is flagged.** The dashboard lets you explore the scores and export the results. Its separate KC1 benchmark shows how the model performed on historical data.
+
+| Dashboard page | What you can check |
+|:--|:--|
+| Single module | Enter measurements and inspect the label and score. |
+| Batch review | Upload a CSV, see the flag count and compare module profiles. |
+| Model performance | Compare validation results and inspect errors on held-out KC1 modules. |
+| Feature importance | See how shuffling each metric affected validation F1. |
+| Clustering | Explore groups of similar modules without treating groups as defect labels. |
+
+<p align="center">
+<a href="assets/demo/ModuVey-Pro-Demo.mp4"><img src="assets/demo/ModuVey-Pro-Demo.gif" width="96%" alt="Pro dashboard walkthrough from single prediction to CSV review, benchmark analysis and exports"></a><br>
+<a href="assets/demo/ModuVey-Pro-Demo.mp4"><strong>Watch Pro in HD · 0:52</strong></a> &nbsp; · &nbsp; <a href="https://raw.githubusercontent.com/MoSayed335/ModuVey-Showcase/main/assets/demo/ModuVey-Pro-Demo.mp4">Download MP4</a>
+</p>
+<p align="center"><a href="https://www.agensi.io/skills/moduvey-pro-ai-defect-prediction-software-quality-analyt"><img src="assets/branding/agensi-pro.svg" alt="Pro on Agensi"></a></p>
+
+**Before you start** · Both skills need precomputed measurements. They cannot read raw source code. A positive score flags a module for review. The score is not a probability. [See all skills by Mohamed on Agensi](https://www.agensi.io/creators/mohamed-sayed-1).
 
 ## Overview
 
@@ -26,10 +86,10 @@ Supply measurements from your existing metrics tool. ModuVey checks the inputs, 
 
 ## Live preview
 
+**General project demo** · This walkthrough includes the research dashboard. For the exact experience in each skill, see [Basic](#moduvey-basic) or [Pro](#moduvey-pro).
+
 <p align="center"><a href="assets/demo/demo.mp4"><img src="assets/demo/demo.gif" width="94%" alt="Dashboard walkthrough from module measurements to a two-row batch and model evaluation"></a><br>
 <a href="assets/demo/demo.mp4"><strong>Watch the full HD recording (MP4)</strong></a> · <a href="https://raw.githubusercontent.com/MoSayed335/ModuVey-Showcase/main/assets/demo/demo.mp4">Direct download</a></p>
-
-The recording shows the full project dashboard with ModuVey branding, historical KC1 charts and two illustrative inputs. Pro has a focused review dashboard. Basic runs from the command line. [Compare the screens and exports](docs/EDITIONS.md).
 
 ## Features
 
@@ -45,6 +105,8 @@ The recording shows the full project dashboard with ModuVey branding, historical
 [Read the feature guide](docs/FEATURES.md)
 
 ## Screenshot gallery
+
+These screens show the full research project. The [Pro walkthrough](#moduvey-pro) shows the five pages included with the skill.
 
 ![Overview with class distribution and performance on held-out modules](assets/screenshots/overview.png)
 
@@ -109,25 +171,6 @@ The study reserved 422 of 2,109 modules for testing. Identical feature vectors s
 
 KC1 is a historical benchmark. Results on a modern codebase depend on its measurement conventions, language and defect reporting practices. Validate locally before using the scores to allocate testing time.
 
-## Editions
-
-| Capability | Basic | Pro |
-|:--|:--|:--|
-| Single module · JSON input and output | Yes | Yes |
-| Local CLI and agent skill | Yes | Yes |
-| CSV batch validation and scoring | — | Up to 10,000 rows |
-| Interactive dashboard | — | Single and batch review |
-| Analytics | Signed score and metric summary | Also score distributions and PCA plots |
-| Feature importance and classifier comparison | — | Validation and benchmark views |
-| Clustering | — | Group assignment and profiles |
-| Exports | Single result JSON | Also batch CSV or JSON and benchmark JSON |
-
-[Compare file limits and workflows](docs/EDITIONS.md)
-
-## Product availability
-
-<p align="center"><strong>Coming Soon on Agensi.io</strong><br>Basic and Pro listing links will appear here once verified.</p>
-
 ## Use cases
 
 | Audience | Example decision |
@@ -172,7 +215,7 @@ These are possible extensions. Neither edition currently includes them.
 
 **Is the source public?** This showcase contains no implementation. The commercial edition packages are distributed separately.
 
-**Where can I get it?** Agensi.io is the planned marketplace. No verified purchase links are available yet.
+**Where can I get it?** Visit [ModuVey Basic](https://www.agensi.io/skills/moduvey-basic-ai-software-defect-risk-predictor) or [ModuVey Pro](https://www.agensi.io/skills/moduvey-pro-ai-defect-prediction-software-quality-analyt) on Agensi. You can also [browse the creator profile](https://www.agensi.io/creators/mohamed-sayed-1).
 
 [More questions about scoring and .NET](docs/FAQ.md)
 
@@ -184,6 +227,7 @@ This public showcase contains documentation and media. The commercial implementa
 
 <p align="center"><strong>Mohamed Sayed Abdelkader</strong><br>Backend .NET Developer<br>Software Engineering | QA | Application Security</p>
 <p align="center">
+<a href="https://www.agensi.io/creators/mohamed-sayed-1"><img src="assets/branding/agensi-creator.svg" alt="Creator on Agensi"></a>
 <a href="https://github.com/MoSayed335"><img src="assets/branding/github.svg" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/mo7amed-abdelkader/"><img src="assets/branding/linkedin.svg" alt="LinkedIn"></a>
 <a href="https://mosayed335.github.io/MYPortfolio/"><img src="assets/branding/portfolio.svg" alt="Portfolio"></a>
